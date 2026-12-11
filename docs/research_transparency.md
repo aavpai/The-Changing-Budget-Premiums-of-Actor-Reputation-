@@ -11,8 +11,9 @@ The research summary identifies Arin-Atharva Pai as the student researcher. The 
 - Franchise classification and lead billing are operational measures with limitations.
 - Cross-source estimates differ in coverage and precision.
 - The original-versus-franchise difference is statistically inconclusive.
-- The selected historical scripts are not the complete final replication pipeline.
-- Source records are excluded; aggregate results are transcribed from the student research summary.
+- The student rebuilt mentor-side reference results using mentor-prepared data and AI coding assistance. The core analysis was computationally reproduced again during December 10 repository curation, which is not additional historical student work.
+- The selected historical scripts and recovered core do not constitute a complete final replication pipeline. See [verification record](core_reproduction.md).
+- Source records are excluded. Reported manuscript estimates and verified aggregate core outputs are separately identified.
 
 ## Release status
 

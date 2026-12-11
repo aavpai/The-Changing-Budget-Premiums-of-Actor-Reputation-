@@ -237,3 +237,8 @@ __marimo__/
 .DS_Store
 *answer*key*
 *note-kit*
+
+# Reviewed aggregate core outputs only
+!/results/nov27/point_estimates.csv
+!/results/nov27/bootstrap_summary.csv
+/results/reproduced/

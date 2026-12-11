@@ -20,3 +20,7 @@ Place authorized files locally in this directory. The scripts expect:
 - `history_cast.csv`: historical film and actor identifiers and billing order.
 
 See each script for its exact input columns. These files are not supplied, so the scripts cannot be run against the original sample from this repository alone.
+
+## Additional inputs for the verified core
+
+The mentor-prepared dataset also requires wiki_films.csv, wiki_cast.csv, imdb_links.csv and team_credits.csv for the core cross-source and team analyses. Set MOV19_DATA_ROOT to the parent of the data directory; see ../docs/core_reproduction.md. The December reputation inputs are not included and its code remains incomplete. Do not redistribute source files without authorization.

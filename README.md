@@ -16,7 +16,7 @@ Research project by Arin-Atharva Pai. This is a curated research companion repos
 
 Use Python and install the dependencies with `python -m pip install -r requirements.txt`. The selected historical scripts require the corresponding authorized source datasets, which are not included. See the code guide before running them.
 
-The available scripts illustrate parts of the research workflow; they do not constitute a complete replication package for the final reported estimates. This repository does not include the complete final analysis pipeline.
+The recovered November 27 core implementation has been rerun on the original authorized data, reproducing the primary budget-premium regressions and 1,000-replicate bootstrap. See [core reproduction record](docs/core_reproduction.md), [core code](code/core/reconcile.py) and [aggregate outputs](results/nov27/). The repository is still a partial reproduction package: the full paper, franchise comparison, and December reputation extension have not been reproduced end to end.
 
 ## Status
 
