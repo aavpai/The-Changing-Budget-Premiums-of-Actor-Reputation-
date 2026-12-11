@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research release safeguards
+/data/*
+!/data/README.md
+/output/
+/private/
+*.zip
+*.xlsx
+*.xls
+*.parquet
+*.csv
+!/results/reported_estimates.csv
+.env.*
+.DS_Store
+*answer*key*
+*note-kit*
