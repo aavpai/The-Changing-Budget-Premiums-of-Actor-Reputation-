@@ -2,24 +2,44 @@
 
 **Evidence from commercially successful films, 1990–2019**
 
-Research project by Arin-Atharva Pai. This is a curated research companion repository, currently in private review before any public release.
+Research portfolio of Arin-Atharva Pai | December 2026 | Empirical economics
 
-## Repository guide
+This repository documents selected AI-assisted computational work undertaken in a mentored film-industry research project. It is a curated research portfolio, not a complete replication archive or a peer-reviewed publication.
 
-- [Research summary and reported findings](docs/research_summary.md) — bibliographic details and numerical results from the submitted student research summary.
-- [Data and definitions](data/README.md) — source databases, scope and access limitations.
-- [Analysis code](code/README.md) — selected historical scripts, their inputs and limitations.
-- [Reported aggregate results](results/reported_estimates.csv) — selected estimates transcribed from the submitted summary, not newly generated outputs.
-- [Research transparency](docs/research_transparency.md) — attribution, limitations and release status.
+## Research question
 
-## Running selected scripts
+How did the association between established lead actors' reputations and film production budgets change between the 1990s and the 2010s? Does the pattern differ between original and franchise films, and across measures of prior reputation?
 
-Use Python and install the dependencies with `python -m pip install -r requirements.txt`. The selected historical scripts require the corresponding authorized source datasets, which are not included. See the code guide before running them.
+## Core evidence
 
-The recovered November 27 core implementation has been rerun on the original authorized data, reproducing the primary budget-premium regressions and 1,000-replicate bootstrap. See [core reproduction record](docs/core_reproduction.md), [core code](code/core/reconcile.py) and [aggregate outputs](results/nov27/). The repository is still a partial reproduction package: the full paper, franchise comparison, and December reputation extension have not been reproduced end to end.
+The archived November 27 computational results cover 3,335 qualifying original films: 1,087 in the 1990s, 1,205 in the 2000s and 1,043 in the 2010s.
 
-## Status
+| Decade | Estimated established-lead log-budget premium |
+|---|---:|
+| 1990s | 0.878 |
+| 2000s | 0.658 |
+| 2010s | 0.433 |
 
-Research in progress; not represented as peer-reviewed or published. The study reports statistical associations, not causal effects on production budgets or actor compensation.
+The estimated change is **−0.445 log points**, with a 95% lead-actor clustered bootstrap interval of [−0.648, −0.225]. This is an observational association, not an estimate of actor pay or a causal effect of casting. The submitted study's original-versus-franchise contrast is inconclusive. Secondary reputation comparisons have additional reproduction limitations.
 
-Repository documentation and curation were AI-assisted. The submitted research summary is the source for the reported findings; the repository does not substitute for the student's own research writing.
+## Start here
+
+- [Evidence and reproducibility map](docs/evidence_map.md) — which claims the included code supports, and which remain outside its scope.
+- [Research summary](docs/research_summary.md) — selected reported manuscript estimates.
+- [Core reproduction record](docs/core_reproduction.md) — sample, estimation, bootstrap, input requirements and instructions.
+- [Core analysis](code/core/reconcile.py) — recovered November 27 implementation, adapted for portable paths.
+- [Archived aggregate results](results/nov27/) — point estimates and bootstrap summaries.
+- [Earlier exploratory analysis](code/README.md) — historical modeling and track-record scripts.
+- [Data sources](data/README.md) and [research transparency](docs/research_transparency.md).
+
+## Research contributions and assistance
+
+The mentor supplied prepared input data, research direction, reference findings and methodological guidance. The student's research workflow involved computational reproduction, exploratory modeling, robustness work and interpretation with substantial ChatGPT assistance in implementation, debugging, statistical computation and methodological discussion. Repository curation and documentation are also AI-assisted. The portfolio is not a claim that the student independently discovered the mentor's reference findings or manually wrote every line of code. The student should confirm their individual contribution statement before external release.
+
+## Running the core
+
+Install Python dependencies from requirements.txt and obtain the authorized input files separately. Follow the instructions in [the core reproduction record](docs/core_reproduction.md). Raw data are excluded. The included scripts cannot reproduce every manuscript result.
+
+## Release status
+
+Private review snapshot, v0.1, December 10, 2026. External access requires owner approval. No confidential answer keys, proprietary mentor implementations or raw source datasets are included. This README is AI-assisted portfolio documentation, not the student's application essay or manuscript.
